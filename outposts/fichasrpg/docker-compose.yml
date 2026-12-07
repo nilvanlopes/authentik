@@ -1,6 +1,6 @@
 services:
   proxy:
-    image: ghcr.io/goauthentik/proxy:2026.8.5@sha256:34640cf41e009ab052d4b9119cea816713adcd1eaac95de6caefebfe86d3fcd9
+    image: ghcr.io/goauthentik/proxy:2026.11.0@sha256:4d698efc87bc338e5052c5cb194c061d771c7ccab200e9b1d6501c8cdf37f022
     user: "0:0"
     environment:
       AUTHENTIK_HOST: http://server:9000
